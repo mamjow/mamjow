@@ -21,7 +21,7 @@ Beyond code, I'm drawn to philosophy, psychology, and why we think and behave th
 
 Most of my work lives in private repositories. What interests me most is the technique behind it, so that is what I describe here.
 
-### 🔧 [Help Cycle](https://helpcycle.moshiri.nl): offline first, with a server that can't read along
+### 🔧 [Help Cycle](https://helpcycle.nl): offline first, with a server that can't read along
 
 A virtual repair café for local communities, where neighbours share repair tasks in groups.
 
